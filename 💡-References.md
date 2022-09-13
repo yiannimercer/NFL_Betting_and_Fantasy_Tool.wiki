@@ -1,8 +1,3 @@
-Welcome to the NFL_Betting_and_Fantasy_Tool wiki!
-
-<aside>
-💡 References
-
 - https://github.com/cwendt94/espn-api - getting fantasy data from my league
     - https://github.com/DesiPilla/espn-api-v3
 - [[Sports Reference Python Package](https://pypi.org/project/sportsreference/)](https://pypi.org/project/sportsreference/) - Player & Team Performance Data
